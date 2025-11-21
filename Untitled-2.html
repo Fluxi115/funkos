@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Coleccionables</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+        }
+
+        /* Header Section */
+        header {
+            /* Placeholder for the comic book background pattern */
+            background-image: url('https://placehold.co/1200x100/e0e0e0/999999?text=Comic+Background+Pattern'); 
+            background-size: cover;
+            background-position: center;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+            position: relative;
+        }
+
+        /* Navigation Links */
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333; /* Dark text to simulate the overlay look */
+            font-weight: bold;
+            font-size: 14px;
+            text-shadow: 1px 1px 0px #fff; /* Halo effect for readability */
+        }
+
+        /* Search Bar */
+        .search-container {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            margin: 0 20px;
+        }
+
+        .search-input {
+            width: 100%;
+            max-width: 400px;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        /* User Actions (Profile/Cart) */
+        .user-actions {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .action-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #333;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            text-shadow: 1px 1px 0px #fff;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Franchises Section */
+        .franchise-section h1 {
+            color: #ff4500; /* Orange color */
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .brand-logos {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .brand-logos img {
+            height: 30px;
+            object-fit: contain;
+            filter: grayscale(0%); /* Optional: ensure they are colored */
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+            gap: 30px;
+        }
+
+        /* Product Card */
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: left;
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 15px;
+            /* Subtle shadow like the image */
+            filter: drop-shadow(0 5px 5px rgba(0,0,0,0.2)); 
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #000;
+            align-self: flex-start;
+            margin-bottom: 10px;
+            padding-left: 10px;
+        }
+
+        .add-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border: none;
+            color: #999;
+            font-size: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .add-btn:hover {
+            background-color: #eee;
+            color: #555;
+        }
+
+        /* Responsive Design for smaller screens */
+        @media (max-width: 900px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            nav ul {
+                display: none; /* Hide nav on small screens for simplicity */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Películas</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">Comics</a></li>
+                <li><a href="#">Deportes</a></li>
+                <li><a href="#">Personalidades</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Buscar">
+        </div>
+
+        <div class="user-actions">
+            <div class="action-item">
+                <span>👤</span> <!-- Placeholder Icon -->
+                <span>Perfil</span>
+            </div>
+            <div class="action-item">
+                <span>🛒</span> <!-- Placeholder Icon -->
+                <span>Carrito</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Franchises Header -->
+        <div class="franchise-section">
+            <h1>Franquicias</h1>
+            <div class="brand-logos">
+                <!-- Replace src with actual logo URLs -->
+                <img src="https://placehold.co/100x40?text=Disney" alt="Disney">
+                <img src="https://placehold.co/100x40?text=MARVEL" alt="Marvel">
+                <img src="https://placehold.co/100x40?text=Nintendo" alt="Nintendo">
+                <img src="https://placehold.co/100x40?text=PlayStation" alt="PlayStation">
+                <img src="https://placehold.co/100x40?text=Nick" alt="Nickelodeon">
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid">
+
+            <!-- Item 1: Godzilla -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Godzilla+Pop" class="product-image" alt="Godzilla Funko">
+                <div class="product-name">Godzilla</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 2: Slash -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Slash+Pop" class="product-image" alt="Slash Funko">
+                <div class="product-name">Slash</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 3: Freddie Mercury -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Freddie+Pop" class="product-image" alt="Freddie Mercury Funko">
+                <div class="product-name">Freddie Mercury</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 4: Axl Rose -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Axl+Rose+Pop" class="product-image" alt="Axl Rose Funko">
+                <div class="product-name">Axl Rose</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 5: Juan Gabriel -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Juan+Gabriel+Pop" class="product-image" alt="Juan Gabriel Funko">
+                <div class="product-name">Juan Gabriel</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 6: Luke Skywalker -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Luke+Skywalker+Pop" class="product-image" alt="Luke Skywalker Funko">
+                <div class="product-name">Luke Skywalker</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 7: Darth Vader -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Darth+Vader+Pop" class="product-image" alt="Darth Vader Funko">
+                <div class="product-name">Darth Vader</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+            <!-- Item 8: Draculaura -->
+            <div class="product-card">
+                <img src="https://placehold.co/200x250?text=Draculaura+Pop" class="product-image" alt="Draculaura Funko">
+                <div class="product-name">Draculaura</div>
+                <button class="add-btn">Añadir al carrito</button>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
